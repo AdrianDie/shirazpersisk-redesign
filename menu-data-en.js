@@ -122,35 +122,48 @@
           ]
         },
         {
-          title: "Red wine",
+          title: "Sparkling wine",
           glassBottle: true,
           items: [
-            { name: "Nebbiolo Flin", desc: "100% Nebbiolo. Rose petals, spice, tobacco and cherry.", glass: 170, bottle: 850 },
-            { name: "Barbera d'Alba", desc: "100% Barbera. Blackberry, cherry and a light touch of oak.", glass: 180, bottle: 899 },
-            { name: "Pinot Nero", desc: "Dark berries, cherry, blackberry, vanilla, spice.", glass: 180, bottle: 900 },
-            { name: "Barbaresco", desc: "100% Nebbiolo. Clover, liquorice, truffle and some cherry.", glass: 215, bottle: 1100 },
-            { name: "Nebbiolo Gentilium", desc: "100% Nebbiolo. Cardamom, five spice, vanilla and cherry.", glass: 190, bottle: 950 },
-            { name: "Riachi Lythe", desc: "Black and red fruit, oak, vanilla and roasted coffee.", bottle: 999 },
-            { name: "Riachi Grand Cuvée", desc: "Full-bodied red wine made from Syrah grapes.", bottle: 999 },
-            { name: "Classique de Rimauresq Rouge 2018", desc: "Complex and mature, dark fruit, spice and pepper.", glass: 150, bottle: 750 }
+            { name: "Mont Ferrant L'Americano Brut", desc: "Catalonia, Spain.", glass: 175, bottle: 795 },
+            { name: "Baron de Ley Sparkling Brut", desc: "Rioja, Spain.", glass: 215, bottle: 995 },
+            { name: "Rathfinny Blanc de Noirs", desc: "Sussex, United Kingdom.", bottle: 1695 }
           ]
         },
         {
           title: "White wine",
           glassBottle: true,
           items: [
-            { name: "House white wine", glass: 125, bottle: 625 },
-            { name: "Chardonnay Sognante", desc: "100% Chardonnay. Pineapple, toasted bread, ripe tropical fruit and oak.", glass: 170, bottle: 850 },
-            { name: "Lugana", desc: "100% Turbiana di Lugana. Fresh, delicate and balanced, slightly tropical and mineral.", glass: 150, bottle: 750 }
+            { name: "La Familia Garganega", desc: "Veneto, Italy.", glass: 155, bottle: 695 },
+            { name: "Hans Bausch Rheingau Riesling Trocken", desc: "Rheingau, Germany.", glass: 160, bottle: 725 },
+            { name: "Jose Pariente Verdejo", desc: "Rueda, Spain. Sommelier's selection: fresh and complex – ideal with chicken and fish.", glass: 195, bottle: 895 },
+            { name: "Hugel Gentil", desc: "Alsace, France. Sommelier's selection: elegant and aromatic – perfect with our starters.", glass: 175, bottle: 795 },
+            { name: "Bucci V.D. Castelli Riserva", desc: "Marche, Italy.", bottle: 1195 }
           ]
         },
         {
-          title: "Rosé & sparkling",
+          title: "Rosé wine",
           glassBottle: true,
           items: [
-            { name: "Remonda Bollicine", desc: "Glera and Pinot Noir. Floral, wild berries such as raspberry.", glass: 130, bottle: 650 },
-            { name: "Langhe Rosato", desc: "Nebbiolo and Barbera. Raspberry, strawberry, dry but fruity.", glass: 150, bottle: 750 },
-            { name: "Jhamel Millesimato Brut", desc: "90% Chardonnay, 10% Pinot Noir. Toasted bread, green apples and sage.", bottle: 1050 }
+            { name: "Martín Códax Marieta Rosé", desc: "Castilla-Mancha, Spain.", glass: 165, bottle: 745 }
+          ]
+        },
+        {
+          title: "Red wine",
+          glassBottle: true,
+          items: [
+            { name: "Blason Reserve G.S.M", desc: "Languedoc, France.", glass: 165, bottle: 745 },
+            { name: "Vidal-Fleury Côtes du Rhône", desc: "Rhône, France. Sommelier's selection: full-bodied and balanced – a classic with Persian dishes.", glass: 185, bottle: 845 },
+            { name: "Marraso Malbec", desc: "Agrelo, Argentina.", glass: 175, bottle: 795 },
+            { name: "Vidal-Fleury Crozes Hermitage", desc: "Rhône, France.", bottle: 1295 },
+            { name: "Flavabom Vine-Dried Shiraz", desc: "Southeast Australia, Australia.", glass: 215, bottle: 995 }
+          ]
+        },
+        {
+          title: "Dessert wine",
+          glassBottle: true,
+          items: [
+            { name: "Inniskillin Vidal Gold", desc: "Niagara Peninsula, Canada.", glass: 265, bottle: 2495 }
           ]
         }
       ]

@@ -125,35 +125,48 @@
           ]
         },
         {
-          title: "Rødvin",
+          title: "Musserende vin",
           glassBottle: true,
           items: [
-            { name: "Nebbiolo Flin", desc: "100% Nebbiolo. Roseblader, krydder, tobakk og kirsebær.", glass: 170, bottle: 850 },
-            { name: "Barbera d'Alba", desc: "100% Barbera. Bjørnebær, kirsebær og lite preg av eik.", glass: 180, bottle: 899 },
-            { name: "Pinot Nero", desc: "Mørke bær, kirsebær, bjørnebær, vanilje, krydder.", glass: 180, bottle: 900 },
-            { name: "Barbaresco", desc: "100% Nebbiolo. Kløver, lakris, trøffel og noe kirsebær.", glass: 215, bottle: 1100 },
-            { name: "Nebbiolo Gentilium", desc: "100% Nebbiolo. Kardemomme, five spice, vanilje og kirsebær.", glass: 190, bottle: 950 },
-            { name: "Riachi Lythe", desc: "Svart og rød frukt, eik, vanilje og brent kaffe.", bottle: 999 },
-            { name: "Riachi Grand Cuvée", desc: "Kraftig rødvin laget på Syrah-druer.", bottle: 999 },
-            { name: "Classique de Rimauresq Rouge 2018", desc: "Kompleks og moden, sorte frukter, krydder og pepper.", glass: 150, bottle: 750 }
+            { name: "Mont Ferrant L'Americano Brut", desc: "Catalonia, Spania.", glass: 175, bottle: 795 },
+            { name: "Baron de Ley Sparkling Brut", desc: "Rioja, Spania.", glass: 215, bottle: 995 },
+            { name: "Rathfinny Blanc de Noirs", desc: "Sussex, Storbritannia.", bottle: 1695 }
           ]
         },
         {
           title: "Hvitvin",
           glassBottle: true,
           items: [
-            { name: "Husets hvitvin", glass: 125, bottle: 625 },
-            { name: "Chardonnay Sognante", desc: "100% Chardonnay. Ananas, ristet brød, moden tropisk frukt og eik.", glass: 170, bottle: 850 },
-            { name: "Lugana", desc: "100% Turbiana di Lugana. Frisk, delikat og balansert, noe tropisk og mineralsk.", glass: 150, bottle: 750 }
+            { name: "La Familia Garganega", desc: "Veneto, Italia.", glass: 155, bottle: 695 },
+            { name: "Hans Bausch Rheingau Riesling Trocken", desc: "Rheingau, Tyskland.", glass: 160, bottle: 725 },
+            { name: "Jose Pariente Verdejo", desc: "Rueda, Spania. Sommelierens anbefaling: frisk og kompleks – ideell til kylling og fisk.", glass: 195, bottle: 895 },
+            { name: "Hugel Gentil", desc: "Alsace, Frankrike. Sommelierens anbefaling: elegant og aromatisk – perfekt til våre forretter.", glass: 175, bottle: 795 },
+            { name: "Bucci V.D. Castelli Riserva", desc: "Marche, Italia.", bottle: 1195 }
           ]
         },
         {
-          title: "Rosé & musserende",
+          title: "Rosévin",
           glassBottle: true,
           items: [
-            { name: "Remonda Bollicine", desc: "Glera og Pinot Noir. Floralt, ville bær som bringebær.", glass: 130, bottle: 650 },
-            { name: "Langhe Rosato", desc: "Nebbiolo og Barbera. Bringebær, jordbær, tørr men fruktig.", glass: 150, bottle: 750 },
-            { name: "Jhamel Millesimato Brut", desc: "90% Chardonnay, 10% Pinot Noir. Ristet brød, grønne epler og salvie.", bottle: 1050 }
+            { name: "Martín Códax Marieta Rosé", desc: "Castilla-Mancha, Spania.", glass: 165, bottle: 745 }
+          ]
+        },
+        {
+          title: "Rødvin",
+          glassBottle: true,
+          items: [
+            { name: "Blason Reserve G.S.M", desc: "Languedoc, Frankrike.", glass: 165, bottle: 745 },
+            { name: "Vidal-Fleury Côtes du Rhône", desc: "Rhône, Frankrike. Sommelierens anbefaling: fyldig og balansert – en klassiker til persiske retter.", glass: 185, bottle: 845 },
+            { name: "Marraso Malbec", desc: "Agrelo, Argentina.", glass: 175, bottle: 795 },
+            { name: "Vidal-Fleury Crozes Hermitage", desc: "Rhône, Frankrike.", bottle: 1295 },
+            { name: "Flavabom Vine-Dried Shiraz", desc: "Southeast Australia, Australia.", glass: 215, bottle: 995 }
+          ]
+        },
+        {
+          title: "Dessertvin",
+          glassBottle: true,
+          items: [
+            { name: "Inniskillin Vidal Gold", desc: "Niagara Peninsula, Canada.", glass: 265, bottle: 2495 }
           ]
         }
       ]
