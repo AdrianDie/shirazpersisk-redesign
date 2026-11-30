@@ -12,29 +12,32 @@
       heading: "Delingsretter",
       note: "Sosiale menyer satt sammen for hele bordet.",
       items: [
-        { name: "6-retters delingsmeny", desc: "Et sosialt måltid inspirert av persisk tradisjon – perfekt for deling. Vinmeny tilgjengelig som tillegg (550,- pr. person).", priceLabel: "545,-", priceSuffix: "pr. person" },
-        { name: "9-retters delingsmeny", desc: "Et sosialt måltid inspirert av persisk tradisjon – perfekt for deling. Minimum 2 personer.", priceLabel: "655,-", priceSuffix: "pr. person" },
-        { name: "Grill mix delingsmeny", desc: "En rikholdig og sosial grillopplevelse: kobideh, joje kebab, chenjeh, barg og lammekoteletter (dande kebab), servert med ris, grillet tomat og nanbrød. Minimum 2–4 personer.", priceLabel: "423,-", priceSuffix: "pr. person" }
+        { name: "6-retters delingsmeny", desc: "En smaksreise gjennom persiske mattradisjoner, komponert for å nytes sammen. Minimum 2 personer. Vinparing: 500,- pr. person.", priceLabel: "569,-", priceSuffix: "pr. person" },
+        { name: "9-retters delingsmeny", desc: "En smaksreise gjennom persiske mattradisjoner, komponert for å nytes sammen. Minimum 2 personer. Vinparing: 590,- pr. person.", priceLabel: "649,-", priceSuffix: "pr. person" },
+        { name: "Grill Mix delingsmeny", desc: "En rikholdig og sosial grillopplevelse: kobideh, joje kebab, chenjeh og lammekoteletter (dande kebab), servert med grillet tomat, ris og libabrød. Minimum 2 personer. Allergener: melk, hvete.", priceLabel: "449,-", priceSuffix: "pr. person" }
       ]
     },
     forretter: {
       label: "Forretter",
       heading: "Forretter",
-      note: "Alle forretter serveres med nybakt nanbrød.",
+      note: "Alle forretter serveres med libabrød (hvete).",
       items: [
-        { name: "Kashk & Bademjan", desc: "Aubergine, stekt mynte, tørket mynte, gurkemeie og løk. Allergener: melk.", price: 105 },
-        { name: "Suppe Joo", desc: "Havre, tomatpuré, løk, tomater og gulrot. Allergener: hvete.", price: 105 },
-        { name: "Hummus", desc: "Kikerter, hvitløk, olivenolje og tahini. Allergener: sesam.", price: 105 },
-        { name: "Burani Bademjan", desc: "Grillet aubergine med yoghurt, hvitløk og krydder. Allergener: melk.", price: 105 }
+        { name: "Kashk & Bademjan", desc: "Aubergine med stekt og tørket mynte, aromatisk gurkemeie og løk. Allergener: melk.", price: 115 },
+        { name: "Suppe Joo", desc: "En fyldig havresuppe med tomatpuré, løk, tomater og gulrot. Allergener: hvete.", price: 125 },
+        { name: "Hummus", desc: "Kikerter med tahini, hvitløk og olivenolje. Allergener: sesam.", price: 125 },
+        { name: "Burani Bademjan", desc: "Grillet aubergine i en delikat kombinasjon med yoghurt, hvitløk og krydder. Allergener: melk.", price: 115 },
+        { name: "Zeytoon Parvardeh", desc: "Tradisjonelle nordiranske marinerte oliven med valnøtter, granateplemelasse, hvitløk og aromatiske urter. Allergener: valnøtter.", price: 75 },
+        { name: "Sabzi & Panir", desc: "Libabrød servert med fetaost, friske urter, reddiker og valnøtter. En klassisk persisk forrett. Allergener: gluten (hvete), melk, valnøtter.", price: 125 },
+        { name: "Torshi", desc: "Tradisjonelle persiske syltede grønnsaker marinert i eddik og aromatiske krydder.", price: 65 }
       ]
     },
     tilbehor: {
       label: "Tilbehør",
       heading: "Tilbehør",
       items: [
-        { name: "Mast Khiar", desc: "Yoghurt med agurk og mynte. Allergener: melk.", price: 80 },
-        { name: "Mast Mosir", desc: "Yoghurt med mosir. Allergener: melk.", price: 80 },
-        { name: "Nanbrød", desc: "Allergener: hvete.", price: 45 }
+        { name: "Mast Khiar", desc: "Frisk yoghurt med agurk og aromatisk mynte. Allergener: melk.", price: 80 },
+        { name: "Mast Mosir", desc: "Yoghurt smaksatt med mosir. Allergener: melk.", price: 80 },
+        { name: "Libabrød", desc: "Allergener: hvete.", price: 20 }
       ]
     },
     grillretter: {
@@ -42,36 +45,38 @@
       heading: "Grillretter",
       note: "Alle grillretter serveres med grillet tomat og ris.",
       items: [
-        { name: "Kobideh", desc: "To spyd av lammekjøttdeig blandet med løk og sort pepper.", price: 300 },
-        { name: "Joje Kebab", desc: "Spyd med yoghurt- og safranmarinert kyllingfilet. Allergener: melk.", price: 330 },
-        { name: "Chenjeh", desc: "Spyd med lammefilet marinert i løk, salt og sort pepper.", price: 350 },
-        { name: "Barg", desc: "Spyd med ytrefilet av lam.", price: 350 },
-        { name: "Shiraz Spesial", desc: "Safran- og yoghurtmarinert kyllingfilet og lammekjøttdeig blandet med løk og krydder. Allergener: melk.", price: 380 },
-        { name: "Dande Kebab", desc: "Fire marinerte lammekoteletter grillet til perfeksjon.", price: 325 },
-        { name: "Grillet Laks", desc: "Safranmarinert laks krydret med sort pepper, paprika og sitronpepper.", price: 300 }
+        { name: "Kobideh", desc: "To saftige grillspyd av lammekjøttdeig, smaksatt med løk og sort pepper.", price: 340 },
+        { name: "Joje Kebab", desc: "Grillet kyllingfilet på spyd, marinert i yoghurt og aromatisk safran. Allergener: melk.", price: 350 },
+        { name: "Chenjeh", desc: "Mør lammefilet på spyd, marinert med løk, salt og sort pepper.", price: 365 },
+        { name: "Barg", desc: "Ytrefilet av lam, tilberedt på grillspyd.", price: 385 },
+        { name: "Shiraz Spesial", desc: "Safran- og yoghurtmarinert kyllingfilet og lammekjøttdeig smaksatt med løk og krydder. Allergener: melk.", price: 395 },
+        { name: "Dande Kebab", desc: "Fire marinerte lammekoteletter, grillet for en rik og saftig smak.", price: 355 },
+        { name: "Grillet Laks", desc: "Grillet laks med safranmarinade, sort pepper, paprika og et friskt preg av sitronpepper. Allergener: fisk.", price: 335 },
+        { name: "Tikke Masti", desc: "Spyd med mør lammefilet marinert i yoghurt, safran, løk og persiske krydder. Allergener: melk.", price: 369 },
+        { name: "Joje Tikke Kebab", desc: "Saftige kyllinglår og kyllingvinger marinert i yoghurt, safran, sitron og persiske krydder. Allergener: melk.", price: 330 },
+        { name: "Meygoo Kebab", desc: "Argentinske scampireker marinert i safran, hvitløk, sitron og persiske krydder, grillet over høy varme. Allergener: skalldyr, melk.", price: 369 }
       ]
     },
     gryteretter: {
       label: "Gryteretter",
       heading: "Gryteretter & risretter",
       items: [
-        { name: "Ghorme Sabzi", desc: "Storfehøyrygg kokt med bønner, urter, lime og persiske krydder. Serveres med ris.", price: 310 },
-        { name: "Zereshk Polo Ba Morgh", desc: "Langtidskokt kyllinglår med krydder, safran og pistasjnøtter. Serveres med ris. Allergener: nøtter.", price: 310 },
-        { name: "Fesenjan", desc: "Kylling i en rik saus av granateple og valnøtter, krydret med safran. Serveres med ris. Allergener: nøtter.", price: 330 },
-        { name: "Gheyme Bademjan", desc: "Storfehøyrygg kokt i tomatpuré, gurkemeie og aromatiske krydder, servert med aubergine og ris.", price: 315 },
-        { name: "Gheyme", desc: "Storfehøyrygg kokt i en tomat- og gurkemeiebasert kryddersaus. Serveres med pommes frites og ris.", price: 310 },
-        { name: "Baghali Polo & Mahiche", desc: "Mørt lammeknoke servert med dill, grønne bønner og ris.", price: 345 },
-        { name: "Dopiaze Meygo", desc: "Reker sautert med løk, pommes frites, gurkemeie, tomatpuré og grønn chili. Serveres med ris. Allergener: skalldyr.", price: 325 },
-        { name: "Dal Adas", desc: "Vegetar. Røde linser kokt med potet, tomatpuré, løk, hvitløk og persiske krydder. Serveres med ris.", price: 270 }
+        { name: "Ghorme Sabzi", desc: "Storfehøyrygg i en aromatisk gryte med bønner, urter, lime og persiske krydder. Serveres med ris.", price: 340 },
+        { name: "Zereshk Polo Ba Morgh", desc: "Langtidskokt kyllinglår med aromatiske krydder, safran og pistasjnøtter. Serveres med ris. Allergener: nøtter.", price: 345 },
+        { name: "Fesenjan", desc: "Kylling i en fyldig granateple- og valnøttsaus, med et delikat preg av safran. Serveres med ris. Allergener: nøtter.", price: 355 },
+        { name: "Gheyme Bademjan", desc: "Storfehøyrygg i en fyldig saus av tomatpuré, gurkemeie og aromatiske krydder, med aubergine. Serveres med ris.", price: 355 },
+        { name: "Gheyme", desc: "Storfehøyrygg i en aromatisk kryddersaus med tomat og gurkemeie. Serveres med pommes frites og ris.", price: 340 },
+        { name: "Dopiaze Meygo", desc: "Sauterte reker med løk, pommes frites, gurkemeie, tomatpuré og grønn chili. Serveres med ris. Allergener: skalldyr.", price: 345 },
+        { name: "Dal Adas", desc: "Vegetar. En aromatisk vegetargryte av røde linser, potet, tomatpuré, løk, hvitløk og persiske krydder. Serveres med ris.", price: 295 }
       ]
     },
     dessert: {
       label: "Dessert",
       heading: "Dessert",
       items: [
-        { name: "Saffron Ice Cream", desc: "Persisk iskrem med safran og pistasjnøtter. Allergener: melk, nøtter.", price: 120 },
-        { name: "Vaniljeis med gulrotjuice", desc: "Vaniljeis toppet med gulrotjuice. Allergener: melk, nøtter.", price: 110 },
-        { name: "Shirmooz", desc: "Melk, banan og honning, toppet med valnøtter. Allergener: melk, nøtter.", price: 120 }
+        { name: "Safranis", desc: "Persisk iskrem med aromatisk safran og pistasjnøtter. Allergener: melk, nøtter.", price: 145 },
+        { name: "Faloodeh Shirazi", desc: "Tradisjonell sorbet fra Shiraz med tynne stivelsesnudler, rosevann og frisk lime, toppet med kirsebærsirup.", price: 149 },
+        { name: "Sholeh Zard", desc: "Persisk safranrispudding med rosevann, kardemomme og mandler, toppet med kanel og pistasjnøtter. Allergener: mandler, pistasjnøtter.", price: 139 }
       ]
     },
     drikker: {

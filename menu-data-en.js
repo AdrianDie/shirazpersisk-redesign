@@ -9,29 +9,32 @@
       heading: "Sharing menus",
       note: "Social menus put together for the whole table.",
       items: [
-        { name: "6-course sharing menu", desc: "A social meal inspired by Persian tradition – perfect for sharing. Wine pairing available as an add-on (550,- per person).", priceLabel: "545,-", priceSuffix: "per person" },
-        { name: "9-course sharing menu", desc: "A social meal inspired by Persian tradition – perfect for sharing. Minimum 2 people.", priceLabel: "655,-", priceSuffix: "per person" },
-        { name: "Grill mix sharing menu", desc: "A generous, social grill experience: kobideh, joje kebab, chenjeh, barg and lamb chops (dande kebab), served with rice, grilled tomato and naan bread. Minimum 2–4 people.", priceLabel: "423,-", priceSuffix: "per person" }
+        { name: "6-course sharing menu", desc: "A journey through Persian food traditions, composed to be enjoyed together. Minimum 2 people. Wine pairing: 500,- per person.", priceLabel: "569,-", priceSuffix: "per person" },
+        { name: "9-course sharing menu", desc: "A journey through Persian food traditions, composed to be enjoyed together. Minimum 2 people. Wine pairing: 590,- per person.", priceLabel: "649,-", priceSuffix: "per person" },
+        { name: "Grill Mix sharing menu", desc: "A generous, social grill experience: kobideh, joje kebab, chenjeh and lamb chops (dande kebab), served with grilled tomato, rice and lavash bread. Minimum 2 people. Allergens: milk, wheat.", priceLabel: "449,-", priceSuffix: "per person" }
       ]
     },
     forretter: {
       label: "Starters",
       heading: "Starters",
-      note: "All starters are served with freshly baked naan bread.",
+      note: "All starters are served with lavash bread (wheat).",
       items: [
-        { name: "Kashk & Bademjan", desc: "Aubergine, fried mint, dried mint, turmeric and onion. Allergens: milk.", price: 105 },
-        { name: "Suppe Joo", desc: "Oats, tomato purée, onion, tomatoes and carrot. Allergens: wheat.", price: 105 },
-        { name: "Hummus", desc: "Chickpeas, garlic, olive oil and tahini. Allergens: sesame.", price: 105 },
-        { name: "Burani Bademjan", desc: "Grilled aubergine with yoghurt, garlic and spices. Allergens: milk.", price: 105 }
+        { name: "Kashk & Bademjan", desc: "Aubergine with fried and dried mint, aromatic turmeric and onion. Allergens: milk.", price: 115 },
+        { name: "Suppe Joo", desc: "A hearty oat soup with tomato purée, onion, tomatoes and carrot. Allergens: wheat.", price: 125 },
+        { name: "Hummus", desc: "Chickpeas with tahini, garlic and olive oil. Allergens: sesame.", price: 125 },
+        { name: "Burani Bademjan", desc: "Grilled aubergine in a delicate combination with yoghurt, garlic and spices. Allergens: milk.", price: 115 },
+        { name: "Zeytoon Parvardeh", desc: "Traditional northern Iranian marinated olives with walnuts, pomegranate molasses, garlic and aromatic herbs. Allergens: walnuts.", price: 75 },
+        { name: "Sabzi & Panir", desc: "Lavash bread served with feta cheese, fresh herbs, radishes and walnuts. A classic Persian starter. Allergens: gluten (wheat), milk, walnuts.", price: 125 },
+        { name: "Torshi", desc: "Traditional Persian pickled vegetables marinated in vinegar and aromatic spices.", price: 65 }
       ]
     },
     tilbehor: {
       label: "Sides",
       heading: "Sides",
       items: [
-        { name: "Mast Khiar", desc: "Yoghurt with cucumber and mint. Allergens: milk.", price: 80 },
-        { name: "Mast Mosir", desc: "Yoghurt with mosir (Persian shallot). Allergens: milk.", price: 80 },
-        { name: "Naan bread", desc: "Allergens: wheat.", price: 45 }
+        { name: "Mast Khiar", desc: "Fresh yoghurt with cucumber and aromatic mint. Allergens: milk.", price: 80 },
+        { name: "Mast Mosir", desc: "Yoghurt flavoured with mosir (Persian shallot). Allergens: milk.", price: 80 },
+        { name: "Lavash bread", desc: "Allergens: wheat.", price: 20 }
       ]
     },
     grillretter: {
@@ -39,36 +42,38 @@
       heading: "Grill dishes",
       note: "All grill dishes are served with grilled tomato and rice.",
       items: [
-        { name: "Kobideh", desc: "Two skewers of minced lamb mixed with onion and black pepper.", price: 300 },
-        { name: "Joje Kebab", desc: "Skewer of chicken fillet marinated in yoghurt and saffron. Allergens: milk.", price: 330 },
-        { name: "Chenjeh", desc: "Skewer of lamb fillet marinated in onion, salt and black pepper.", price: 350 },
-        { name: "Barg", desc: "Skewer of lamb sirloin.", price: 350 },
-        { name: "Shiraz Special", desc: "Saffron and yoghurt marinated chicken fillet and minced lamb mixed with onion and spices. Allergens: milk.", price: 380 },
-        { name: "Dande Kebab", desc: "Four marinated lamb chops grilled to perfection.", price: 325 },
-        { name: "Grilled Salmon", desc: "Saffron-marinated salmon seasoned with black pepper, paprika and lemon pepper.", price: 300 }
+        { name: "Kobideh", desc: "Two juicy skewers of minced lamb, seasoned with onion and black pepper.", price: 340 },
+        { name: "Joje Kebab", desc: "Grilled chicken fillet on skewers, marinated in yoghurt and aromatic saffron. Allergens: milk.", price: 350 },
+        { name: "Chenjeh", desc: "Tender lamb fillet on skewers, marinated with onion, salt and black pepper.", price: 365 },
+        { name: "Barg", desc: "Lamb sirloin, prepared on grill skewers.", price: 385 },
+        { name: "Shiraz Special", desc: "Saffron and yoghurt marinated chicken fillet and minced lamb seasoned with onion and spices. Allergens: milk.", price: 395 },
+        { name: "Dande Kebab", desc: "Four marinated lamb chops, grilled for a rich and juicy flavour.", price: 355 },
+        { name: "Grilled Salmon", desc: "Grilled salmon with saffron marinade, black pepper, paprika and a fresh touch of lemon pepper. Allergens: fish.", price: 335 },
+        { name: "Tikke Masti", desc: "Skewers of tender lamb fillet marinated in yoghurt, saffron, onion and Persian spices. Allergens: milk.", price: 369 },
+        { name: "Joje Tikke Kebab", desc: "Juicy chicken thighs and wings marinated in yoghurt, saffron, lemon and Persian spices. Allergens: milk.", price: 330 },
+        { name: "Meygoo Kebab", desc: "Argentine scampi prawns marinated in saffron, garlic, lemon and Persian spices, grilled over high heat. Allergens: shellfish, milk.", price: 369 }
       ]
     },
     gryteretter: {
       label: "Stews",
       heading: "Stews & rice dishes",
       items: [
-        { name: "Ghorme Sabzi", desc: "Beef chuck cooked with beans, herbs, lime and Persian spices. Served with rice.", price: 310 },
-        { name: "Zereshk Polo Ba Morgh", desc: "Slow-cooked chicken thigh with spices, saffron and pistachios. Served with rice. Allergens: nuts.", price: 310 },
-        { name: "Fesenjan", desc: "Chicken in a rich pomegranate and walnut sauce, seasoned with saffron. Served with rice. Allergens: nuts.", price: 330 },
-        { name: "Gheyme Bademjan", desc: "Beef chuck cooked in tomato purée, turmeric and aromatic spices, served with aubergine and rice.", price: 315 },
-        { name: "Gheyme", desc: "Beef chuck cooked in a tomato and turmeric spice sauce. Served with French fries and rice.", price: 310 },
-        { name: "Baghali Polo & Mahiche", desc: "Tender lamb shank served with dill, green beans and rice.", price: 345 },
-        { name: "Dopiaze Meygo", desc: "Prawns sautéed with onion, French fries, turmeric, tomato purée and green chili. Served with rice. Allergens: shellfish.", price: 325 },
-        { name: "Dal Adas", desc: "Vegetarian. Red lentils cooked with potato, tomato purée, onion, garlic and Persian spices. Served with rice.", price: 270 }
+        { name: "Ghorme Sabzi", desc: "Beef chuck in an aromatic stew with beans, herbs, lime and Persian spices. Served with rice.", price: 340 },
+        { name: "Zereshk Polo Ba Morgh", desc: "Slow-cooked chicken thigh with aromatic spices, saffron and pistachios. Served with rice. Allergens: nuts.", price: 345 },
+        { name: "Fesenjan", desc: "Chicken in a rich pomegranate and walnut sauce with a delicate touch of saffron. Served with rice. Allergens: nuts.", price: 355 },
+        { name: "Gheyme Bademjan", desc: "Beef chuck in a rich sauce of tomato purée, turmeric and aromatic spices, with aubergine. Served with rice.", price: 355 },
+        { name: "Gheyme", desc: "Beef chuck in an aromatic spice sauce with tomato and turmeric. Served with French fries and rice.", price: 340 },
+        { name: "Dopiaze Meygo", desc: "Sautéed prawns with onion, French fries, turmeric, tomato purée and green chili. Served with rice. Allergens: shellfish.", price: 345 },
+        { name: "Dal Adas", desc: "Vegetarian. An aromatic stew of red lentils, potato, tomato purée, onion, garlic and Persian spices. Served with rice.", price: 295 }
       ]
     },
     dessert: {
       label: "Dessert",
       heading: "Dessert",
       items: [
-        { name: "Saffron Ice Cream", desc: "Persian ice cream with saffron and pistachios. Allergens: milk, nuts.", price: 120 },
-        { name: "Vanilla ice cream with carrot juice", desc: "Vanilla ice cream topped with carrot juice. Allergens: milk, nuts.", price: 110 },
-        { name: "Shirmooz", desc: "Milk, banana and honey, topped with walnuts. Allergens: milk, nuts.", price: 120 }
+        { name: "Saffron Ice Cream", desc: "Persian ice cream with aromatic saffron and pistachios. Allergens: milk, nuts.", price: 145 },
+        { name: "Faloodeh Shirazi", desc: "Traditional sorbet from Shiraz with thin starch noodles, rosewater and fresh lime, topped with cherry syrup.", price: 149 },
+        { name: "Sholeh Zard", desc: "Persian saffron rice pudding with rosewater, cardamom and almonds, topped with cinnamon and pistachios. Allergens: almonds, pistachios.", price: 139 }
       ]
     },
     drikker: {
