@@ -54,7 +54,7 @@
   // Google Ads conversion: "Shiraz - Table Booking" (fires on click since booking happens on booking.gastroplanner.no)
   document.querySelectorAll('a[href*="booking.gastroplanner.no"]').forEach(function(a){
     a.addEventListener('click', function(){
-      if (typeof gtag === 'function') {
+      if (typeof gtag === 'function' && window.samtykkeTil && window.samtykkeTil('ads')) {
         gtag('event', 'conversion', {'send_to': 'AW-10846831105/56bsCMOxpJccEIGElrQo'});
       }
     });
@@ -67,6 +67,7 @@
   ];
   window.dataLayer = window.dataLayer || [];
   document.addEventListener('click', function (e) {
+    if (!window.samtykkeTil || !window.samtykkeTil('ads')) return;
     var a = e.target.closest('a[href]');
     if (!a) return;
     adsClicks.forEach(function (c) {
